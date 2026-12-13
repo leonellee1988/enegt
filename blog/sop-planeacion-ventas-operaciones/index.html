@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S&amp;OP: cómo poner a ventas, marketing y operaciones a planear con el mismo número | E+N</title>
+<meta name="description" content="Qué es el S&amp;OP (planeación de ventas y operaciones), cómo funciona su ciclo mensual y cómo empezar sin software caro. Guía práctica de E+N.">
+<link rel="canonical" href="https://www.enegt.com/blog/sop-planeacion-ventas-operaciones/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+
+<meta property="og:title" content="S&amp;OP: cómo poner a ventas, marketing y operaciones a planear con el mismo número">
+<meta property="og:description" content="Qué es el S&amp;OP, cómo funciona su ciclo de cinco pasos y cómo empezar con herramientas gratuitas. Incluye los indicadores para medirlo.">
+<meta property="og:image" content="https://www.enegt.com/blog/sop-planeacion-ventas-operaciones/og-image.png">
+<meta property="og:url" content="https://www.enegt.com/blog/sop-planeacion-ventas-operaciones/">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Figtree:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "S&OP: cómo poner a ventas, marketing y operaciones a planear con el mismo número",
+      "description": "Qué es el S&OP (planeación de ventas y operaciones), cómo funciona su ciclo mensual y cómo empezar sin software caro. Guía práctica de E+N.",
+      "image": "https://www.enegt.com/blog/sop-planeacion-ventas-operaciones/og-image.png",
+      "author": { "@type": "Organization", "name": "E+N", "url": "https://www.enegt.com/" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "E+N",
+        "logo": { "@type": "ImageObject", "url": "https://www.enegt.com/favicon-192.png" }
+      },
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "inLanguage": "es",
+      "about": ["S&OP", "Planeación de ventas y operaciones", "Business Intelligence", "Planeación de la demanda", "Inventario"],
+      "mainEntityOfPage": "https://www.enegt.com/blog/sop-planeacion-ventas-operaciones/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿El S&OP es solo para fábricas o empresas grandes?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Sirve a cualquier empresa que tenga que decidir con anticipación cuánto comprar, producir o contratar: distribuidoras, comercios, restaurantes con varias sucursales o empresas de servicios que planean personal. En una empresa pequeña puede ser una reunión de una hora al mes con tres personas." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito un ERP para hacer S&OP?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No para empezar. Un ERP facilita tener los datos ordenados, pero el proceso puede arrancar con una hoja de cálculo bien armada y el historial de ventas." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cada cuánto se hace el S&OP?",
+          "acceptedAnswer": { "@type": "Answer", "text": "La reunión ejecutiva se hace una vez al mes. Algunas empresas agregan una revisión semanal corta para atender desviaciones urgentes." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia hay entre S&OP e IBP?",
+          "acceptedAnswer": { "@type": "Answer", "text": "El IBP (Integrated Business Planning) es una versión más madura del S&OP, con más peso de las finanzas y de la estrategia. Para la mayoría de empresas, el primer paso es un S&OP que funcione." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S5D4MQP2BJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-S5D4MQP2BJ');
+</script>
+
+<style>
+  :root{
+    --navy:#14213D; --navy-deep:#0B1526; --navy-card:#1B2C4F; --navy-card-hi:#233865;
+    --terra:#B5451B; --terra-bright:#E0642F; --gold:#C9954A; --gold-bright:#E4B36C;
+    --cream:#FDFAF7; --line:rgba(253,250,247,0.10); --line-soft:rgba(253,250,247,0.06); --muted:#9AA5BF;
+    --blue:#5B7FD6;
+    --serif:'Newsreader',Georgia,serif; --sans:'Figtree',Arial,sans-serif; --mono:'DM Mono',ui-monospace,monospace;
+    --ease:cubic-bezier(.22,.7,.2,1);
+  }
+  *{box-sizing:border-box; margin:0; padding:0; min-width:0;}
+  body{font-family:var(--sans); background:var(--navy-deep); color:var(--cream); line-height:1.65; overflow-x:clip;}
+  h1,h2,h3{font-family:var(--serif); font-weight:600; letter-spacing:-0.3px; color:var(--cream); line-height:1.15;}
+  a{color:inherit;}
+  .wrap{max-width:1100px; margin:0 auto; padding:0 32px;}
+
+  .progress{position:fixed; top:0; left:0; height:3px; width:100%; z-index:40; transform-origin:0 50%; transform:scaleX(0);
+    background:linear-gradient(90deg, var(--gold), var(--terra-bright));}
+
+  header{position:sticky; top:0; z-index:20; background:rgba(11,21,38,0.86); backdrop-filter:blur(10px); border-bottom:1px solid var(--line-soft);}
+  header .wrap{display:flex; align-items:center; justify-content:space-between; height:78px;}
+  .brand-mark{display:flex; align-items:center; gap:10px; text-decoration:none;}
+  .brand-mark svg{height:30px; width:auto;}
+  .brand-mark span{font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:19px; color:var(--cream); letter-spacing:0.5px;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    background:linear-gradient(135deg, var(--terra-bright), var(--terra));
+    color:var(--cream); text-decoration:none; font-family:var(--sans); font-weight:600; font-size:15px;
+    padding:12px 26px; border-radius:4px; border:none;
+    box-shadow:0 0 0 1px rgba(224,100,47,0.35), 0 8px 24px -8px rgba(224,100,47,0.55);
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .btn:hover{transform:translateY(-2px); box-shadow:0 0 0 1px rgba(224,100,47,0.5), 0 12px 28px -6px rgba(224,100,47,0.7);}
+
+  .article-hero{position:relative; padding:64px 0 24px; overflow:hidden;}
+  .article-hero::before{
+    content:""; position:absolute; top:-300px; left:50%; transform:translateX(-50%);
+    width:900px; height:900px; border-radius:50%; pointer-events:none;
+    background:radial-gradient(circle, rgba(201,149,74,0.14) 0%, rgba(181,69,27,0.07) 40%, transparent 70%);
+  }
+  .article-hero .content-col{position:relative; max-width:760px;}
+  .eyebrow{font-family:var(--sans); font-weight:600; font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--gold-bright); margin-bottom:18px; display:flex; align-items:center; gap:10px;}
+  .eyebrow svg{width:20px; height:20px;}
+  .article-hero h1{font-size:46px; line-height:1.06; letter-spacing:-0.6px; margin-bottom:22px; text-wrap:balance;}
+  .meta-line{color:var(--muted); font-size:13.5px; font-family:var(--mono);}
+  .meta-line span{margin-right:6px;}
+
+  article{padding:16px 0 40px;}
+  .content-col{max-width:700px; margin:0 auto; padding:0 24px;}
+  .wide{max-width:900px; margin-left:auto; margin-right:auto; padding:0 24px;}
+  .content-col p{font-size:18px; margin-bottom:24px;}
+  .content-col p.lede{font-family:var(--serif); font-size:23px; line-height:1.45; color:var(--cream);}
+  .content-col h2{font-size:32px; margin:64px 0 20px; text-wrap:balance;}
+  .content-col strong{color:var(--gold-bright); font-weight:600;}
+  .content-col a.inline-link{color:var(--gold-bright); text-decoration:underline; text-underline-offset:3px;}
+  .fig-cap{text-align:center; font-size:13.5px; color:var(--muted); margin:14px auto 36px; max-width:640px;}
+  .mono-label{font-family:var(--mono); font-size:12px; color:var(--muted); letter-spacing:.5px;}
+
+  .rv{opacity:0; transform:translateY(22px); transition:opacity .8s var(--ease), transform .8s var(--ease);}
+  .rv.in{opacity:1; transform:none;}
+
+  /* ===== Figura 1: cuatro números, un plan ===== */
+  .align{margin:40px auto 0; background:var(--navy-card); border:1px solid var(--line); border-radius:18px; padding:26px 26px 30px; position:relative; overflow:hidden;}
+  .align::after{content:""; position:absolute; left:50%; bottom:-180px; width:520px; height:300px; transform:translateX(-50%); background:radial-gradient(closest-side, rgba(201,149,74,0.0), transparent); transition:background 1.2s ease; pointer-events:none;}
+  .align.agreed::after{background:radial-gradient(closest-side, rgba(201,149,74,0.22), transparent);}
+  .align .top{display:flex; justify-content:space-between; margin-bottom:18px;}
+  .align .top b{font-weight:500; color:var(--gold-bright);}
+  .depts{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:14px; position:relative; z-index:1;}
+  .dept{border:1px solid var(--line); border-radius:12px; padding:16px 14px; text-align:center; background:rgba(11,21,38,0.35);
+    opacity:0; transform:translateY(10px); transition:opacity .6s ease, transform .6s var(--ease), border-color .8s ease;}
+  .dept .dl{font-family:var(--sans); font-weight:600; font-size:14px; margin-bottom:6px;}
+  .dept .dn{font-family:var(--mono); font-size:30px; line-height:1.1; color:var(--cream); transition:opacity .8s ease, color .8s ease;}
+  .dept .ds{font-size:12.5px; color:var(--muted); margin-top:6px; line-height:1.35;}
+  .dept i{display:block; width:28px; height:3px; border-radius:2px; margin:0 auto 10px;}
+  .align.play .dept{opacity:1; transform:none;}
+  .align.linked .dept .dn{opacity:.4;}
+  .align.linked .dept{border-color:rgba(201,149,74,0.35);}
+  .links{display:block; width:100%; height:90px; margin:-2px 0 -2px;}
+  .links path{fill:none; stroke:var(--gold); stroke-width:1.6; stroke-dasharray:1; stroke-dashoffset:1; opacity:.85;
+    transition:stroke-dashoffset 1.1s var(--ease);}
+  .align.linked .links path{stroke-dashoffset:0;}
+  .agreed-box{position:relative; z-index:1; max-width:430px; margin:0 auto; text-align:center; border:1px solid var(--gold); border-radius:14px; padding:18px 20px;
+    background:linear-gradient(160deg, rgba(201,149,74,0.16), rgba(27,44,79,0.9) 70%);
+    opacity:0; transform:scale(.94); transition:opacity .7s ease, transform .7s var(--ease), box-shadow 1s ease;}
+  .align.agreed .agreed-box{opacity:1; transform:none; box-shadow:0 0 0 6px rgba(201,149,74,0.08), 0 18px 40px -18px rgba(228,179,108,0.6);}
+  .agreed-box .al{font-family:var(--mono); font-size:12px; color:var(--gold-bright); letter-spacing:.6px; text-transform:uppercase;}
+  .agreed-box .an{font-family:var(--mono); font-size:46px; line-height:1.1; margin:6px 0 4px;
+    background:linear-gradient(135deg, var(--gold-bright), var(--terra-bright)); -webkit-background-clip:text; background-clip:text; color:transparent;}
+  .agreed-box .as{font-size:14px; color:var(--cream); line-height:1.45;}
+  .mob-arrow{display:none;}
+
+  /* Definición */
+  .define{border:1px solid rgba(201,149,74,0.45); border-radius:14px; padding:26px 28px; margin:8px 0 28px;
+    background:linear-gradient(120deg, rgba(201,149,74,0.12), rgba(181,69,27,0.06) 60%, transparent);}
+  .define .term{font-family:var(--mono); font-size:13px; color:var(--gold-bright); margin-bottom:8px;}
+  .define p{margin:0 !important; font-size:18px;}
+
+  /* ===== Figura 2: la balanza ===== */
+  .balance{display:grid; grid-template-columns:1.25fr 1fr; gap:24px; align-items:center; margin:34px 0 14px;
+    background:var(--navy-card); border:1px solid var(--line); border-radius:18px; padding:24px;}
+  .balance svg{width:100%; height:auto; display:block;}
+  .bx{transition:opacity .45s ease, transform .45s var(--ease); transform-box:fill-box; transform-origin:50% 100%;}
+  .bx.off{opacity:0; transform:scale(.4);}
+  .beam-glow{opacity:0; transition:opacity .6s ease;}
+  .balance.even .beam-glow{opacity:1;}
+  .bal-text p.state{min-height:0; font-family:var(--mono); font-size:12px; letter-spacing:.6px; text-transform:uppercase; margin-bottom:8px; transition:color .4s ease;}
+  .bal-text h3{font-size:25px; margin-bottom:8px;}
+  .bal-text p{font-size:15.5px; color:var(--muted); line-height:1.55; min-height:96px;}
+  .bal-text .swap{transition:opacity .35s ease, transform .35s var(--ease);}
+  .bal-text .swap.out{opacity:0; transform:translateY(6px);}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px;}
+  .chip{font-family:var(--sans); font-size:13px; font-weight:500; color:var(--muted); background:transparent; border:1px solid var(--line); border-radius:30px; padding:7px 14px; cursor:pointer; transition:all .25s ease;}
+  .chip:hover{color:var(--cream); border-color:var(--gold);}
+  .chip[aria-pressed="true"]{color:var(--navy-deep); background:var(--gold-bright); border-color:var(--gold-bright);}
+
+  /* Cifras */
+  .stats{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px; margin:30px 0 18px;}
+  .stat{background:var(--navy-card); border:1px solid var(--line); border-radius:14px; padding:24px 22px; display:flex; flex-direction:column;}
+  .stat .num{font-family:var(--mono); font-weight:500; font-size:46px; line-height:1; margin-bottom:14px; white-space:nowrap;
+    background:linear-gradient(135deg, var(--gold-bright), var(--terra-bright)); -webkit-background-clip:text; background-clip:text; color:transparent;}
+  .stat p{font-size:14.5px; color:var(--muted); line-height:1.5; flex:1;}
+  .stat small{display:block; margin-top:14px; padding-top:12px; border-top:1px solid var(--line); font-family:var(--mono); font-size:11.5px; color:var(--gold-bright); letter-spacing:.4px;}
+
+  /* ===== Figura 3: el ciclo ===== */
+  .cycle{display:grid; grid-template-columns:360px 1fr; gap:30px; align-items:center; margin:34px 0 14px;
+    background:var(--navy-card); border:1px solid var(--line); border-radius:18px; padding:26px;}
+  .cycle svg{width:100%; max-width:360px; height:auto; display:block; margin:0 auto; overflow:visible;}
+  .cy-track{fill:none; stroke:rgba(253,250,247,0.08); stroke-width:6;}
+  .cy-prog{fill:none; stroke:url(#gGold); stroke-width:6; stroke-linecap:round; transition:stroke-dashoffset 1s var(--ease);}
+  .cy-node{cursor:pointer;}
+  .cy-node circle{fill:var(--navy-deep); stroke:rgba(253,250,247,0.22); stroke-width:1.5; transition:fill .5s ease, stroke .5s ease, r .5s var(--ease);}
+  .cy-node text{font-family:'DM Mono',monospace; font-size:15px; fill:var(--muted); text-anchor:middle; dominant-baseline:central; transition:fill .5s ease; pointer-events:none;}
+  .cy-node .cap{font-family:'Figtree',sans-serif; font-size:12.5px; fill:var(--muted);}
+  .cy-node.done circle{stroke:var(--gold);}
+  .cy-node.done text{fill:var(--gold-bright);}
+  .cy-node.on circle{fill:url(#gGold); stroke:var(--gold-bright);}
+  .cy-node.on text{fill:var(--navy-deep);}
+  .cy-node.on .cap{fill:var(--cream);}
+  .cy-node:focus{outline:none;}
+  .cy-node:focus-visible circle{stroke:var(--cream); stroke-width:2.5;}
+  .cy-center .big{font-family:'Newsreader',serif; font-size:30px; fill:var(--cream); text-anchor:middle;}
+  .cy-center .small{font-family:'DM Mono',monospace; font-size:11.5px; fill:var(--gold-bright); text-anchor:middle; letter-spacing:.6px;}
+  .cy-pulse{fill:none; stroke:var(--gold-bright); stroke-width:1.5; opacity:0;}
+  .cycle.run .cy-pulse{animation:pulse 2.4s ease-out infinite;}
+  @keyframes pulse{0%{opacity:.7; transform:scale(1)} 100%{opacity:0; transform:scale(1.9)}}
+  .cy-panel p.week{min-height:0; font-family:var(--mono); font-size:12.5px; color:var(--gold-bright); letter-spacing:.5px; margin-bottom:8px;}
+  .cy-panel h3{font-size:27px; margin-bottom:10px;}
+  .cy-panel p{font-size:16px; color:var(--muted); line-height:1.6; min-height:104px;}
+  .cy-panel .who{display:flex; flex-wrap:wrap; gap:6px; margin-top:14px;}
+  .cy-panel .who span{font-family:var(--mono); font-size:11.5px; color:var(--cream); border:1px solid var(--line); border-radius:20px; padding:3px 10px;}
+  .cy-swap{transition:opacity .35s ease, transform .35s var(--ease);}
+  .cy-swap.out{opacity:0; transform:translateY(6px);}
+  .cy-bar{display:flex; gap:6px; margin-top:20px;}
+  .cy-bar i{flex:1; height:3px; border-radius:2px; background:rgba(253,250,247,0.1); overflow:hidden; position:relative;}
+  .cy-bar i::after{content:""; position:absolute; inset:0; background:var(--gold-bright); transform:scaleX(0); transform-origin:0 50%;}
+  .cy-bar i.done::after{transform:scaleX(1);}
+  .cy-bar i.on::after{animation:fillbar var(--dur,4.2s) linear forwards;}
+  .cycle.paused .cy-bar i.on::after{animation:none; transform:scaleX(1);}
+  @keyframes fillbar{to{transform:scaleX(1)}}
+
+  /* ===== Figura 4: demanda vs plan ===== */
+  .chart{margin:34px 0 14px; background:var(--navy-card); border:1px solid var(--line); border-radius:18px; padding:22px 22px 16px;}
+  .chart-head{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px; margin-bottom:12px;}
+  .seg{display:inline-flex; border:1px solid var(--line); border-radius:30px; padding:3px; background:rgba(11,21,38,0.4);}
+  .seg button{font-family:var(--sans); font-size:13.5px; font-weight:600; color:var(--muted); background:transparent; border:0; border-radius:30px; padding:7px 16px; cursor:pointer; transition:all .3s ease;}
+  .seg button[aria-pressed="true"]{background:var(--gold-bright); color:var(--navy-deep);}
+  .gapnum{font-family:var(--mono); font-size:13px; color:var(--muted); text-align:right;}
+  .gapnum b{font-weight:500; font-size:22px; color:var(--cream); margin-left:6px;}
+  .chart svg{width:100%; height:auto; display:block;}
+  .ax{font-family:'DM Mono',monospace; font-size:11px; fill:var(--muted);}
+  .ann{font-family:'DM Mono',monospace; font-size:10.5px; fill:var(--gold-bright);}
+  .grid line{stroke:rgba(253,250,247,0.06);}
+  .ln-d{fill:none; stroke:var(--cream); stroke-width:2.4; stroke-linejoin:round; stroke-linecap:round;}
+  .ln-p{fill:none; stroke:var(--gold-bright); stroke-width:2.4; stroke-dasharray:7 6; stroke-linejoin:round; opacity:0; transition:opacity .8s ease .6s;}
+  .chart.in .ln-p{opacity:1;}
+  .chart.narrow .ax{font-size:15px;} .chart.narrow .ann{font-size:14px;}
+  .draw{stroke-dasharray:1; stroke-dashoffset:1;}
+  .chart.in .draw{stroke-dashoffset:0; transition:stroke-dashoffset 1.8s var(--ease);}
+  .gapbar{opacity:0; transition:opacity .6s ease .9s;}
+  .chart.in .gapbar{opacity:.55;}
+  .legend{display:flex; flex-wrap:wrap; gap:18px; margin-top:8px; font-size:13px; color:var(--muted);}
+  .legend span{display:inline-flex; align-items:center; gap:8px;}
+  .legend i{display:inline-block; width:18px; height:3px; border-radius:2px;}
+
+  /* Checklist */
+  .checks{list-style:none; display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; margin:28px 0 20px !important;}
+  .checks li{display:flex; gap:14px; background:var(--navy-card); border:1px solid var(--line); border-radius:14px; padding:20px; margin:0 !important;}
+  .checks svg{flex:0 0 28px; width:28px; height:28px;}
+  .checks svg circle{fill:none; stroke:rgba(201,149,74,0.5); stroke-width:1.5;}
+  .checks svg path{fill:none; stroke:var(--gold-bright); stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1; stroke-dashoffset:1; transition:stroke-dashoffset .6s var(--ease);}
+  .checks li.in svg path{stroke-dashoffset:0; transition-delay:.35s;}
+  .checks h3{font-family:var(--sans); font-weight:600; font-size:16.5px; letter-spacing:0; margin-bottom:4px;}
+  .checks p{font-size:15px !important; color:var(--muted); margin:0 !important; line-height:1.5;}
+
+  /* Indicadores */
+  .kpis{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px; margin:28px 0 18px;}
+  .kpi{background:var(--navy-card); border:1px solid var(--line); border-radius:14px; padding:22px; transition:border-color .3s ease, transform .3s var(--ease), background .3s ease;}
+  .kpi:hover{border-color:var(--gold); transform:translateY(-3px); background:var(--navy-card-hi);}
+  .kpi .spark{width:100%; height:46px; display:block; margin-bottom:14px;}
+  .kpi .spark path.l{fill:none; stroke:var(--gold-bright); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1; stroke-dashoffset:1;}
+  .kpi .spark path.a{fill:url(#gArea); opacity:0; transition:opacity 1s ease .8s;}
+  .kpi .spark circle{fill:var(--gold-bright); opacity:0; transition:opacity .4s ease 1.4s;}
+  .kpi.in .spark path.l{stroke-dashoffset:0; transition:stroke-dashoffset 1.4s var(--ease) .2s;}
+  .kpi.in .spark path.a, .kpi.in .spark circle{opacity:1;}
+  .kpi .k{font-family:var(--mono); font-size:11.5px; color:var(--gold-bright); letter-spacing:.5px; text-transform:uppercase; margin-bottom:6px;}
+  .kpi h3{font-size:21px; margin-bottom:6px;}
+  .kpi p{font-size:15px !important; color:var(--muted); margin:0 !important; line-height:1.55;}
+
+  .pullquote{
+    border-left:3px solid var(--gold); background:var(--navy-card);
+    padding:26px 30px; margin:40px 0; border-radius:0 10px 10px 0;
+    font-family:var(--serif); font-size:24px; font-style:italic; line-height:1.4; color:var(--gold-bright);
+  }
+
+  .errors{list-style:none; margin:24px 0 !important; counter-reset:e;}
+  .errors li{position:relative; padding:18px 0 18px 56px; border-bottom:1px solid var(--line-soft); margin:0 !important; font-size:17px;}
+  .errors li::before{counter-increment:e; content:"0" counter(e); position:absolute; left:0; top:18px; font-family:var(--mono); font-size:14px; color:var(--terra-bright); border:1px solid rgba(224,100,47,0.5); border-radius:6px; padding:2px 8px;}
+
+  .faq{margin:20px 0 10px;}
+  .faq details{border-bottom:1px solid var(--line);}
+  .faq summary{list-style:none; cursor:pointer; display:flex; justify-content:space-between; gap:16px; align-items:center; padding:18px 2px; font-family:var(--serif); font-weight:500; font-size:20px;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+"; flex:0 0 auto; font-family:var(--sans); font-size:24px; color:var(--gold-bright); transition:transform .25s var(--ease);}
+  .faq details[open] summary::after{transform:rotate(45deg);}
+  .faq summary:hover{color:var(--gold-bright);}
+  .faq details p{color:var(--muted); font-size:16.5px; padding:0 2px 20px; margin:0;}
+
+  .cta-box{
+    max-width:700px; margin:64px auto 0; padding:40px 32px; text-align:center; position:relative; overflow:hidden;
+    background:var(--navy-card); border:1px solid var(--line); border-radius:16px;
+  }
+  .cta-box::before{content:""; position:absolute; inset:auto -40% -140% -40%; height:300px; background:radial-gradient(closest-side, rgba(201,149,74,0.22), transparent); pointer-events:none;}
+  .cta-box h3{font-size:28px; margin-bottom:12px; position:relative;}
+  .cta-box p{color:var(--muted); font-size:16.5px; margin-bottom:24px; position:relative;}
+
+  footer{padding:56px 0; border-top:1px solid var(--line-soft); margin-top:64px;}
+  footer .wrap{display:flex; flex-direction:column; align-items:center; gap:20px; text-align:center;}
+  footer .social{display:flex; gap:20px; flex-wrap:wrap; justify-content:center;}
+  footer .social a{font-family:var(--sans); font-size:13px; color:var(--muted); text-decoration:none;}
+  footer .social a:hover{color:var(--gold-bright);}
+  .copyright{font-size:12.5px; color:var(--muted);}
+
+  @media (max-width: 860px){
+    .cycle{grid-template-columns:1fr; gap:18px;}
+    .cycle svg{max-width:320px;}
+    .cy-panel{text-align:center;}
+    .cy-panel .who{justify-content:center;}
+    .cy-panel p{min-height:0;}
+    .balance{grid-template-columns:1fr; gap:10px;}
+    .bal-text{text-align:center;}
+    .bal-text p{min-height:0;}
+    .chips{justify-content:center;}
+  }
+  @media (max-width: 760px){
+    .wrap{padding:0 20px;}
+    .article-hero{padding:44px 0 16px;}
+    .article-hero h1{font-size:31px;}
+    .content-col p{font-size:16.5px;}
+    .content-col p.lede{font-size:20px;}
+    .content-col h2{font-size:26px; margin:48px 0 16px;}
+    .align{padding:20px 16px 22px;}
+    .depts{grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px;}
+    .dept .dn{font-size:25px;}
+    .links{display:none;}
+    .mob-arrow{display:block; text-align:center; margin:12px 0 10px; opacity:0; transition:opacity .6s ease;}
+    .mob-arrow svg{width:22px; height:22px;}
+    .align.linked .mob-arrow{opacity:1;}
+    .agreed-box .an{font-size:38px;}
+    .stats{grid-template-columns:1fr;}
+    .chart{padding:18px 12px 14px;}
+    .chart-head{justify-content:center;}
+    .gapnum{text-align:center; width:100%;}
+    .gapnum b{display:block; margin:4px 0 0;}
+    .checks{grid-template-columns:1fr;}
+    .kpis{grid-template-columns:1fr;}
+    .pullquote{font-size:20px; padding:22px;}
+    .cta-box{padding:30px 22px; margin:48px 16px 0;}
+    .faq summary{font-size:18px;}
+  }
+  @media (max-width: 420px){
+    header .wrap{height:64px;}
+    .brand-mark span{font-size:16px;}
+    .btn{padding:9px 16px; font-size:13px;}
+    .article-hero h1{font-size:27px;}
+    .dept .ds{font-size:11.5px;}
+  }
+  @media (min-width: 1600px){
+    .content-col{max-width:780px;}
+    .content-col p{font-size:20px;}
+    .article-hero h1{font-size:56px;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .rv, .dept, .agreed-box, .mob-arrow{opacity:1 !important; transform:none !important; transition:none !important;}
+    .links path, .draw, .checks svg path, .kpi .spark path.l{stroke-dashoffset:0 !important; transition:none !important;}
+    .gapbar{opacity:.55 !important; transition:none !important;}
+    .ln-p{opacity:1 !important; transition:none !important;}
+    .kpi .spark path.a, .kpi .spark circle{opacity:1 !important;}
+    .cy-pulse{display:none;}
+    .cy-bar{display:none;}
+    .progress{display:none;}
+    .kpi, .btn{transition:none;}
+  }
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- Degradados compartidos por las figuras -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E4B36C"/><stop offset="1" stop-color="#E0642F"/></linearGradient>
+    <linearGradient id="gArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E4B36C" stop-opacity=".28"/><stop offset="1" stop-color="#E4B36C" stop-opacity="0"/></linearGradient>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="brand-mark" href="/">
+      <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="78" fill="none" stroke="#FDFAF7" stroke-width="10"/><rect x="87" y="48" width="26" height="104" fill="#C9954A"/><rect x="48" y="87" width="104" height="26" fill="#B5451B"/><circle cx="100" cy="100" r="13" fill="#0B1526"/></svg>
+      <span>E+N</span>
+    </a>
+    <a class="btn" href="https://wa.me/50255509829" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+  </div>
+</header>
+
+<div class="article-hero">
+  <div class="content-col">
+    <p class="eyebrow">
+      <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="78" fill="none" stroke="#E4B36C" stroke-width="12"/><rect x="87" y="48" width="26" height="104" fill="#C9954A"/><rect x="48" y="87" width="104" height="26" fill="#B5451B"/><circle cx="100" cy="100" r="13" fill="#0B1526"/></svg>
+      Blog E+N · S&amp;OP
+    </p>
+    <h1>S&amp;OP: cómo poner a ventas, marketing y operaciones a planear con el mismo número</h1>
+    <p class="meta-line"><span>15 de diciembre, 2026</span>·<span> 7 min de lectura</span>·<span> Por E+N</span></p>
+  </div>
+</div>
+
+<article>
+
+  <figure class="wide">
+    <div class="align" id="align" role="img" aria-label="Ventas planea 1,400 unidades, marketing 1,800, operaciones 1,000 y finanzas 1,200. Tras el S&amp;OP, las cuatro áreas acuerdan un solo plan de 1,250 unidades.">
+      <p class="top mono-label"><span>Plan de enero, en unidades</span><b>4 áreas</b></p>
+      <div class="depts">
+        <div class="dept" style="transition-delay:0s"><i style="background:#5B7FD6"></i><p class="dl">Ventas</p><p class="dn" data-n="1400">1,400</p><p class="ds">la meta comercial</p></div>
+        <div class="dept" style="transition-delay:.12s"><i style="background:#E0642F"></i><p class="dl">Marketing</p><p class="dn" data-n="1800">1,800</p><p class="ds">si la promoción funciona</p></div>
+        <div class="dept" style="transition-delay:.24s"><i style="background:#9AA5BF"></i><p class="dl">Operaciones</p><p class="dn" data-n="1000">1,000</p><p class="ds">la capacidad actual</p></div>
+        <div class="dept" style="transition-delay:.36s"><i style="background:#C9954A"></i><p class="dl">Finanzas</p><p class="dn" data-n="1200">1,200</p><p class="ds">lo que alcanza el presupuesto</p></div>
+      </div>
+      <svg class="links" viewBox="0 0 800 90" preserveAspectRatio="none" aria-hidden="true">
+        <path pathLength="1" d="M100 0 C100 55 400 35 400 90"/>
+        <path pathLength="1" d="M300 0 C300 50 400 40 400 90" style="transition-delay:.1s"/>
+        <path pathLength="1" d="M500 0 C500 50 400 40 400 90" style="transition-delay:.2s"/>
+        <path pathLength="1" d="M700 0 C700 55 400 35 400 90" style="transition-delay:.3s"/>
+      </svg>
+      <div class="mob-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#E4B36C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M6 13l6 6 6-6"/></svg></div>
+      <div class="agreed-box">
+        <p class="al">Plan acordado</p>
+        <p class="an" data-n="1250">1,250</p>
+        <p class="as">con un turno extra y la promoción movida a la segunda quincena</p>
+      </div>
+    </div>
+    <figcaption class="fig-cap">Cuatro áreas llegan con cuatro números razonables. El S&amp;OP los convierte en uno solo.</figcaption>
+  </figure>
+
+  <div class="content-col">
+
+    <p class="lede rv">Marketing lanza una promoción que funciona mejor de lo esperado. En tres días se agota el producto estrella, mientras la bodega sigue llena de lo que nadie pidió. Ventas culpa a producción, producción culpa al pronóstico y finanzas pregunta por qué subió el inventario si también subieron las ventas.</p>
+
+    <p class="rv">Si la escena te suena, el problema no es de ventas ni de producción. Es de planeación. Cada área trabaja con su propio número: ventas tiene una meta, marketing un calendario de campañas, operaciones una capacidad y finanzas un presupuesto. Por separado, los cuatro tienen sentido. Juntos, casi nunca cuadran.</p>
+
+    <h2 class="rv">Qué es el S&amp;OP, en una frase</h2>
+    <div class="define rv">
+      <p class="term">S&amp;OP · Sales and Operations Planning (planeación de ventas y operaciones)</p>
+      <p>Un proceso mensual en el que ventas, marketing, operaciones y finanzas revisan juntos la demanda esperada y la capacidad disponible, y acuerdan un solo plan para los próximos meses.</p>
+    </div>
+    <p class="rv">No es un software ni un reporte. Es una forma ordenada de tomar decisiones: qué vamos a vender, qué vamos a producir o comprar, y qué hacemos cuando las dos cosas no coinciden.</p>
+
+    <h2 class="rv">Lo que cuesta planear por separado</h2>
+    <p class="rv">Cuando la demanda y el suministro no se hablan, el error aparece de dos formas: faltantes o sobrantes. Y muchas veces, las dos en el mismo mes.</p>
+  </div>
+
+  <div class="wide">
+    <div class="balance rv" id="balance">
+      <svg viewBox="0 0 520 300" role="img" aria-label="Balanza entre demanda y suministro que se inclina hacia los faltantes, luego hacia los sobrantes y finalmente se equilibra.">
+        <ellipse class="beam-glow" cx="260" cy="92" rx="200" ry="26" fill="url(#gArea)"/>
+        <path d="M260 92 L260 250" stroke="#9AA5BF" stroke-width="5" stroke-linecap="round"/>
+        <path d="M215 262 L305 262 L282 246 L238 246 Z" fill="#233865" stroke="rgba(253,250,247,0.15)"/>
+        <g id="beam">
+          <rect x="78" y="88" width="364" height="8" rx="4" fill="url(#gGold)"/>
+        </g>
+        <circle cx="260" cy="92" r="9" fill="#0B1526" stroke="#E4B36C" stroke-width="3"/>
+        <g id="panL">
+          <path d="M0 0 L-46 62 M0 0 L46 62" stroke="rgba(253,250,247,0.35)" stroke-width="1.5"/>
+          <path d="M-62 62 Q0 92 62 62 Z" fill="#233865" stroke="#5B7FD6" stroke-width="2"/>
+          <g class="boxes">
+            <rect class="bx" x="-41" y="46" width="22" height="16" rx="3" fill="#5B7FD6"/>
+            <rect class="bx" x="-11" y="46" width="22" height="16" rx="3" fill="#5B7FD6"/>
+            <rect class="bx" x="19" y="46" width="22" height="16" rx="3" fill="#5B7FD6"/>
+            <rect class="bx" x="-26" y="28" width="22" height="16" rx="3" fill="#7F9BE0"/>
+            <rect class="bx" x="4" y="28" width="22" height="16" rx="3" fill="#7F9BE0"/>
+          </g>
+          <text x="0" y="112" text-anchor="middle" font-family="DM Mono, monospace" font-size="13" fill="#9AA5BF">Demanda</text>
+        </g>
+        <g id="panR">
+          <path d="M0 0 L-46 62 M0 0 L46 62" stroke="rgba(253,250,247,0.35)" stroke-width="1.5"/>
+          <path d="M-62 62 Q0 92 62 62 Z" fill="#233865" stroke="#C9954A" stroke-width="2"/>
+          <g class="boxes">
+            <rect class="bx" x="-41" y="46" width="22" height="16" rx="3" fill="#C9954A"/>
+            <rect class="bx" x="-11" y="46" width="22" height="16" rx="3" fill="#C9954A"/>
+            <rect class="bx" x="19" y="46" width="22" height="16" rx="3" fill="#C9954A"/>
+            <rect class="bx" x="-26" y="28" width="22" height="16" rx="3" fill="#E4B36C"/>
+            <rect class="bx" x="4" y="28" width="22" height="16" rx="3" fill="#E4B36C"/>
+          </g>
+          <text x="0" y="112" text-anchor="middle" font-family="DM Mono, monospace" font-size="13" fill="#9AA5BF">Suministro</text>
+        </g>
+      </svg>
+      <div class="bal-text">
+        <div class="swap" id="balSwap">
+          <p class="state" id="balState" style="color:#5B7FD6">Caso 1 · Faltantes</p>
+          <h3 id="balTitle">La demanda pesa más</h3>
+          <p id="balDesc">El cliente quiere comprar y no hay producto. Se pierde la venta, a veces también el cliente, y se pagan envíos urgentes para apagar el incendio.</p>
+        </div>
+        <div class="chips" role="group" aria-label="Elegir un caso">
+          <button class="chip" type="button" data-s="0" aria-pressed="true">Faltantes</button>
+          <button class="chip" type="button" data-s="1" aria-pressed="false">Sobrantes</button>
+          <button class="chip" type="button" data-s="2" aria-pressed="false">Con S&amp;OP</button>
+        </div>
+      </div>
+    </div>
+    <p class="fig-cap">Toca cada caso para ver cómo se mueve la balanza.</p>
+
+    <div class="stats">
+      <div class="stat rv">
+        <div class="num" data-count="6.5" data-dec="1" data-suffix="%">6.5%</div>
+        <p>de las ventas del comercio minorista en el mundo se pierde cada año entre productos agotados y exceso de inventario. Dos terceras partes vienen de los agotados.</p>
+        <small>IHL Group · Estudio de distorsión de inventario 2025</small>
+      </div>
+      <div class="stat rv" style="transition-delay:.12s">
+        <div class="num" data-range="10,30" data-suffix="%">10 a 30%</div>
+        <p>menos inventario han logrado empresas que pusieron el S&amp;OP al centro de toda su planeación.</p>
+        <small>Bain &amp; Company</small>
+      </div>
+      <div class="stat rv" style="transition-delay:.24s">
+        <div class="num" data-range="20,50" data-suffix="%">20 a 50%</div>
+        <p>más precisión en sus pronósticos, en esas mismas empresas, además de más entregas a tiempo.</p>
+        <small>Bain &amp; Company</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-col">
+    <p class="rv">Ninguna de estas mejoras llega por instalar un sistema. Llega porque las áreas empiezan a decidir juntas, con los mismos datos, antes de que el problema aparezca en la bodega o con el cliente.</p>
+
+    <h2 class="rv">El ciclo de S&amp;OP: cinco pasos, un mes</h2>
+    <p class="rv">El S&amp;OP funciona como un ciclo que se repite cada mes. Cada paso alimenta al siguiente, y la reunión de la última semana es donde se toman las decisiones.</p>
+  </div>
+
+  <div class="wide">
+    <div class="cycle rv" id="cycle">
+      <svg viewBox="0 0 360 360" aria-hidden="true">
+        <circle class="cy-track" cx="180" cy="180" r="130"/>
+        <circle class="cy-prog" id="cyProg" cx="180" cy="180" r="130" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 180 180)"/>
+        <g class="cy-center">
+          <text class="big" x="180" y="182">1 mes</text>
+          <text class="small" x="180" y="206" id="cyStep">PASO 01 DE 05</text>
+        </g>
+        <g id="cyNodes"></g>
+      </svg>
+      <div class="cy-panel" aria-live="polite">
+        <div class="cy-swap" id="cySwap">
+          <p class="week" id="cyWeek">Semana 1</p>
+          <h3 id="cyTitle">Revisión de datos</h3>
+          <p id="cyDesc"></p>
+          <div class="who" id="cyWho"></div>
+        </div>
+        <div class="cy-bar" id="cyBar"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+    <p class="fig-cap">Toca cualquier paso para detenerte en él.</p>
+  </div>
+
+  <div class="content-col">
+    <p class="rv">Un dato útil: la reunión ejecutiva no debería durar más de una o dos horas. Si se lleva toda la tarde, casi siempre es porque el trabajo de las semanas anteriores no se hizo.</p>
+
+    <h2 class="rv">Dónde entra el marketing (y por qué casi siempre se queda fuera)</h2>
+    <p class="rv">En muchas empresas, el S&amp;OP se ve como un tema de bodega y producción. Es un error. Marketing es el área que mueve la demanda a propósito: una promoción, un lanzamiento, una campaña de temporada o un descuento por volumen cambian qué compra el cliente y cuándo lo compra.</p>
+    <p class="rv">Si operaciones se entera de la campaña el mismo día que se publica, el resultado ya está escrito: o se agota el producto, o se compra de más por miedo a que se agote.</p>
+  </div>
+
+  <div class="wide">
+    <div class="chart rv" id="chart">
+      <div class="chart-head">
+        <div class="seg" role="group" aria-label="Comparar planes">
+          <button type="button" data-mode="0" aria-pressed="true">Sin S&amp;OP</button>
+          <button type="button" data-mode="1" aria-pressed="false">Con S&amp;OP</button>
+        </div>
+        <p class="gapnum">Diferencia acumulada en el año<b id="gapVal">0</b></p>
+      </div>
+      <svg id="chartSvg" viewBox="0 0 760 300" role="img" aria-label="Ejemplo ilustrativo de un año. Sin S&amp;OP, el plan es casi plano y no sigue los picos de enero, marzo, julio y diciembre. Con S&amp;OP, el plan sigue la demanda y la diferencia se reduce.">
+        <g class="grid" id="grid"></g>
+        <g id="gapBars"></g>
+        <path class="ln-p" id="lnPlan"/>
+        <path class="ln-d draw" id="lnDem" pathLength="1"/>
+        <g id="dots"></g>
+        <g id="labels"></g>
+      </svg>
+      <div class="legend">
+        <span><i style="background:#FDFAF7"></i>Demanda real</span>
+        <span><i style="background:#E4B36C"></i>Plan de operaciones</span>
+        <span><i style="background:#E0642F; opacity:.8"></i>Faltante</span>
+        <span><i style="background:#5B7FD6; opacity:.8"></i>Sobrante</span>
+      </div>
+    </div>
+    <p class="fig-cap">Ejemplo ilustrativo. En Guatemala, el regreso a clases, el Bono 14 y el aguinaldo mueven la demanda de muchos sectores, igual que las campañas propias.</p>
+  </div>
+
+  <div class="content-col">
+    <p class="rv">Por eso recomendamos que el calendario de marketing tenga un lugar fijo en el S&amp;OP. Cada campaña entra al plan de demanda con fecha, alcance y una estimación de cuánto va a mover las ventas. Al cerrar el mes se compara lo estimado con lo real, y la siguiente estimación sale mejor.</p>
+
+    <h2 class="rv">Cómo empezar sin software caro</h2>
+    <p class="rv">El S&amp;OP no exige un sistema costoso para arrancar. Exige orden. Estos son los seis elementos mínimos:</p>
+
+    <ul class="checks">
+      <li class="rv"><svg viewBox="0 0 28 28"><circle cx="14" cy="14" r="12.5"/><path pathLength="1" d="M8.5 14.5l3.6 3.6 7.4-8"/></svg><div><h3>Un responsable del proceso</h3><p>Alguien que convoque, prepare los datos y dé seguimiento. No tiene que ser gerente, pero sí contar con el respaldo de la dirección.</p></div></li>
+      <li class="rv" style="transition-delay:.08s"><svg viewBox="0 0 28 28"><circle cx="14" cy="14" r="12.5"/><path pathLength="1" d="M8.5 14.5l3.6 3.6 7.4-8"/></svg><div><h3>Una fecha fija al mes</h3><p>La misma semana, todos los meses. Si la reunión se mueve cada vez, deja de ser un proceso.</p></div></li>
+      <li class="rv"><svg viewBox="0 0 28 28"><circle cx="14" cy="14" r="12.5"/><path pathLength="1" d="M8.5 14.5l3.6 3.6 7.4-8"/></svg><div><h3>Historial de ventas</h3><p>Idealmente de 24 meses, por producto o familia de productos, para ver tendencias y temporadas.</p></div></li>
+      <li class="rv" style="transition-delay:.08s"><svg viewBox="0 0 28 28"><circle cx="14" cy="14" r="12.5"/><path pathLength="1" d="M8.5 14.5l3.6 3.6 7.4-8"/></svg><div><h3>Planear por familias</h3><p>Al inicio, trabaja con 5 a 15 familias de productos. El detalle por código se resuelve después, en la operación diaria.</p></div></li>
+      <li class="rv"><svg viewBox="0 0 28 28"><circle cx="14" cy="14" r="12.5"/><path pathLength="1" d="M8.5 14.5l3.6 3.6 7.4-8"/></svg><div><h3>Un solo archivo o tablero</h3><p>Los mismos números para todos. Si cada área llega con su propio archivo, la reunión se va en discutir cuál está bien.</p></div></li>
+      <li class="rv" style="transition-delay:.08s"><svg viewBox="0 0 28 28"><circle cx="14" cy="14" r="12.5"/><path pathLength="1" d="M8.5 14.5l3.6 3.6 7.4-8"/></svg><div><h3>Reglas para decidir</h3><p>Acuerden antes qué pasa cuando la demanda supera la capacidad: quién tiene prioridad, si se pagan horas extra o si se ajusta la promoción.</p></div></li>
+    </ul>
+
+    <p class="rv">Para arrancar alcanza con herramientas gratuitas: Google Sheets o Excel para armar el plan, y Power BI Desktop, que también es gratuito, para convertirlo en un tablero que todos entiendan.</p>
+
+    <h2 class="rv">Cuatro indicadores para saber si funciona</h2>
+    <p class="rv">Lo que no se mide, no se mejora. Con estos cuatro indicadores, revisados cada mes, se sabe si el S&amp;OP está dando resultados:</p>
+
+    <div class="kpis">
+      <div class="kpi rv">
+        <svg class="spark" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><path class="a" d="M0 38 L33 34 L66 36 L100 26 L133 22 L166 14 L200 8 L200 46 L0 46 Z"/><path class="l" pathLength="1" d="M0 38 L33 34 L66 36 L100 26 L133 22 L166 14 L200 8"/></svg>
+        <p class="k">Demanda</p>
+        <h3>Precisión del pronóstico</h3>
+        <p>Qué tan cerca estuvo lo que se planeó vender de lo que realmente se vendió.</p>
+      </div>
+      <div class="kpi rv" style="transition-delay:.1s">
+        <svg class="spark" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><path class="a" d="M0 30 L33 28 L66 22 L100 24 L133 16 L166 12 L200 10 L200 46 L0 46 Z"/><path class="l" pathLength="1" d="M0 30 L33 28 L66 22 L100 24 L133 16 L166 12 L200 10"/></svg>
+        <p class="k">Cliente</p>
+        <h3>Nivel de servicio</h3>
+        <p>Qué porcentaje de los pedidos se entregó completo y a tiempo.</p>
+      </div>
+      <div class="kpi rv">
+        <svg class="spark" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><path class="a" d="M0 8 L33 12 L66 10 L100 20 L133 24 L166 26 L200 27 L200 46 L0 46 Z"/><path class="l" pathLength="1" d="M0 8 L33 12 L66 10 L100 20 L133 24 L166 26 L200 27"/></svg>
+        <p class="k">Inventario</p>
+        <h3>Días de inventario</h3>
+        <p>Cuántos días podrías vender con lo que hay en bodega. Ni muy alto, porque es dinero parado, ni muy bajo, porque aumenta el riesgo de agotados.</p>
+      </div>
+      <div class="kpi rv" style="transition-delay:.1s">
+        <svg class="spark" viewBox="0 0 200 46" preserveAspectRatio="none" aria-hidden="true"><path class="a" d="M0 34 L33 24 L66 28 L100 18 L133 20 L166 12 L200 12 L200 46 L0 46 Z"/><path class="l" pathLength="1" d="M0 34 L33 24 L66 28 L100 18 L133 20 L166 12 L200 12"/></svg>
+        <p class="k">Operación</p>
+        <h3>Cumplimiento del plan</h3>
+        <p>Qué tanto de lo que se acordó producir o comprar se hizo realmente.</p>
+      </div>
+    </div>
+
+    <div class="pullquote rv">"El S&amp;OP no busca adivinar el futuro. Busca que, cuando el futuro cambie, toda la empresa se entere al mismo tiempo."</div>
+
+    <h2 class="rv">Tres errores que conviene evitar</h2>
+    <ul class="errors">
+      <li class="rv"><strong>Convertirlo en una reunión de reportes.</strong> Si todo el tiempo se va en revisar lo que pasó y no se toma ninguna decisión, no es S&amp;OP: es una junta más.</li>
+      <li class="rv"><strong>Dejar fuera a finanzas o a marketing.</strong> Sin finanzas, el plan no se traduce a dinero. Sin marketing, el plan ignora a quien más mueve la demanda.</li>
+      <li class="rv"><strong>Empezar por el software.</strong> Un sistema ayuda cuando el proceso ya existe. Si se instala antes, solo automatiza el desorden.</li>
+    </ul>
+
+    <h2 class="rv">Preguntas frecuentes</h2>
+    <div class="faq rv">
+      <details>
+        <summary>¿El S&amp;OP es solo para fábricas o empresas grandes?</summary>
+        <p>No. Sirve a cualquier empresa que tenga que decidir con anticipación cuánto comprar, producir o contratar: distribuidoras, comercios, restaurantes con varias sucursales o empresas de servicios que planean personal. En una empresa pequeña puede ser una reunión de una hora al mes con tres personas.</p>
+      </details>
+      <details>
+        <summary>¿Necesito un ERP para hacer S&amp;OP?</summary>
+        <p>No para empezar. Un ERP facilita tener los datos ordenados, pero el proceso puede arrancar con una hoja de cálculo bien armada y el historial de ventas.</p>
+      </details>
+      <details>
+        <summary>¿Cada cuánto se hace?</summary>
+        <p>La reunión ejecutiva se hace una vez al mes. Algunas empresas agregan una revisión semanal corta para atender desviaciones urgentes.</p>
+      </details>
+      <details>
+        <summary>¿Qué diferencia hay entre S&amp;OP e IBP?</summary>
+        <p>El IBP (Integrated Business Planning) es una versión más madura del S&amp;OP, con más peso de las finanzas y de la estrategia. Para la mayoría de empresas, el primer paso es un S&amp;OP que funcione.</p>
+      </details>
+    </div>
+
+    <h2 class="rv">La conclusión</h2>
+    <p class="rv">Las empresas que planean por separado pagan dos veces: una cuando se les agota lo que el cliente quiere y otra cuando les sobra lo que nadie compra. El S&amp;OP no elimina la incertidumbre, pero hace que todas las áreas respondan a ella con el mismo plan.</p>
+    <p class="rv">En <a class="inline-link" href="/#servicios">E+N trabajamos el S&amp;OP</a> desde los datos: ordenamos el historial, armamos el tablero y acompañamos las primeras reuniones hasta que el proceso camine solo. Y como también hacemos marketing, nos aseguramos de que tus campañas estén dentro del plan, no fuera de él.</p>
+  </div>
+
+  <div class="cta-box rv">
+    <h3>¿Tus áreas planean con el mismo número?</h3>
+    <p>Un diagnóstico digital gratuito de 30 minutos basta para revisarlo juntos. Sin compromiso.</p>
+    <a class="btn" href="https://wa.me/50255509829" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+  </div>
+
+</article>
+
+<footer>
+  <div class="wrap">
+    <a class="brand-mark" href="/">
+      <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="78" fill="none" stroke="#FDFAF7" stroke-width="10"/><rect x="87" y="48" width="26" height="104" fill="#C9954A"/><rect x="48" y="87" width="104" height="26" fill="#B5451B"/><circle cx="100" cy="100" r="13" fill="#0B1526"/></svg>
+      <span>E+N</span>
+    </a>
+    <div class="social">
+      <a href="https://www.instagram.com/enegt_26/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/company/ene-marketing-bi/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.facebook.com/enegt" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://wa.me/50255509829" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div class="copyright">© 2026 E+N · Marketing + Business Intelligence · Guatemala</div>
+  </div>
+</footer>
+
+<script>
+{
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const NS = 'http://www.w3.org/2000/svg';
+  const fmt = (n) => Math.round(n).toLocaleString('en-US');
+  const ease = (k) => 1 - Math.pow(1 - k, 3);
+  const tween = (dur, fn, done) => {
+    if (reduce) { fn(1); if (done) done(); return; }
+    const t0 = performance.now();
+    const step = (t) => { const k = Math.min((t - t0) / dur, 1); fn(ease(k)); if (k < 1) requestAnimationFrame(step); else if (done) done(); };
+    requestAnimationFrame(step);
+  };
+  const mk = (tag, attrs, parent) => { const el = document.createElementNS(NS, tag); for (const k in attrs) el.setAttribute(k, attrs[k]); if (parent) parent.appendChild(el); return el; };
+
+  // Barra de progreso de lectura
+  const bar = document.getElementById('progress');
+  const onScroll = () => {
+    const h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(h.scrollTop / max, 1) : 0) + ')';
+  };
+  if (!reduce) { window.addEventListener('scroll', onScroll, {passive:true}); onScroll(); }
+
+  // Contadores
+  const countUp = (el) => {
+    const suf = el.dataset.suffix || '';
+    if (el.dataset.range) {
+      const [a, b] = el.dataset.range.split(',').map(Number);
+      tween(1400, (e) => { el.textContent = Math.round(a * e) + ' a ' + Math.round(b * e) + suf; });
+    } else {
+      const end = +el.dataset.count, dec = +(el.dataset.dec || 0);
+      tween(1400, (e) => { el.textContent = (end * e).toFixed(dec) + suf; });
+    }
+  };
+
+  /* ===== Figura 1: cuatro números, un plan ===== */
+  const align = document.getElementById('align');
+  const playAlign = () => {
+    align.classList.add('play');
+    align.querySelectorAll('.dept .dn').forEach((n, i) => {
+      const end = +n.dataset.n;
+      setTimeout(() => tween(1000, (e) => { n.textContent = fmt(end * e); }), reduce ? 0 : 200 + i * 120);
+    });
+    setTimeout(() => align.classList.add('linked'), reduce ? 0 : 1700);
+    setTimeout(() => {
+      align.classList.add('agreed');
+      const an = align.querySelector('.agreed-box .an');
+      tween(900, (e) => { an.textContent = fmt(1000 + 250 * e); });
+    }, reduce ? 0 : 2700);
+  };
+
+  /* ===== Figura 2: la balanza ===== */
+  const balance = document.getElementById('balance');
+  const beam = document.getElementById('beam');
+  const panL = document.getElementById('panL'), panR = document.getElementById('panR');
+  const bxL = panL.querySelectorAll('.bx'), bxR = panR.querySelectorAll('.bx');
+  const PX = 260, PY = 92, L = 180;
+  const states = [
+    {ang:-11, l:5, r:2, color:'#5B7FD6', label:'Caso 1 · Faltantes', title:'La demanda pesa más',
+     desc:'El cliente quiere comprar y no hay producto. Se pierde la venta, a veces también el cliente, y se pagan envíos urgentes para apagar el incendio.'},
+    {ang:11, l:2, r:5, color:'#E0642F', label:'Caso 2 · Sobrantes', title:'El suministro pesa más',
+     desc:'Se compró o se produjo de más. El dinero queda parado en bodega, el producto envejece y al final se vende con descuento para recuperar algo.'},
+    {ang:0, l:4, r:4, color:'#E4B36C', label:'Caso 3 · Con S&OP', title:'Las dos se equilibran',
+     desc:'La demanda y el suministro se revisan juntos cada mes. Los ajustes se deciden antes, no cuando el problema ya llegó al cliente.'}
+  ];
+  let angNow = 0, balIdx = -1, balTimer = null, balAuto = true;
+  const placeBeam = (a) => {
+    const r = a * Math.PI / 180, c = Math.cos(r), s = Math.sin(r);
+    beam.setAttribute('transform', 'rotate(' + a + ' ' + PX + ' ' + PY + ')');
+    panL.setAttribute('transform', 'translate(' + (PX - (L - 8) * c) + ' ' + (PY - (L - 8) * s) + ')');
+    panR.setAttribute('transform', 'translate(' + (PX + (L - 8) * c) + ' ' + (PY + (L - 8) * s) + ')');
+  };
+  placeBeam(0);
+  const swapText = (wrap, fill) => {
+    if (reduce) { fill(); return; }
+    wrap.classList.add('out');
+    setTimeout(() => { fill(); wrap.classList.remove('out'); }, 300);
+  };
+  const setBalance = (i) => {
+    if (i === balIdx) return;
+    balIdx = i;
+    const st = states[i], from = angNow;
+    bxL.forEach((b, k) => b.classList.toggle('off', k >= st.l));
+    bxR.forEach((b, k) => b.classList.toggle('off', k >= st.r));
+    balance.classList.toggle('even', i === 2);
+    // Movimiento con un pequeño rebote, como una balanza real
+    tween(1100, (e) => {
+      const over = Math.sin(e * Math.PI) * 0.12 * (st.ang - from);
+      angNow = from + (st.ang - from) * e + over * (1 - e);
+      placeBeam(angNow);
+    }, () => { angNow = st.ang; placeBeam(angNow); });
+    swapText(document.getElementById('balSwap'), () => {
+      const s = document.getElementById('balState');
+      s.textContent = st.label; s.style.color = st.color;
+      document.getElementById('balTitle').textContent = st.title;
+      document.getElementById('balDesc').textContent = st.desc;
+    });
+    balance.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(+c.dataset.s === i)));
+  };
+  const balLoop = () => {
+    if (!balAuto) return;
+    setBalance((balIdx + 1) % 3);
+    balTimer = setTimeout(balLoop, 3800);
+  };
+  balance.querySelectorAll('.chip').forEach((c) => c.addEventListener('click', () => {
+    balAuto = false; clearTimeout(balTimer); setBalance(+c.dataset.s);
+  }));
+
+  /* ===== Figura 3: el ciclo ===== */
+  const steps = [
+    {w:'Semana 1', t:'Revisión de datos', d:'Se cierran las cifras del mes: ventas reales, inventario, pedidos pendientes y qué tanto se acertó con el pronóstico anterior.', who:['BI','Finanzas']},
+    {w:'Semana 1 y 2', t:'Plan de demanda', d:'Ventas y marketing proponen cuánto se va a vender en los próximos meses, con promociones, lanzamientos y temporadas incluidas.', who:['Ventas','Marketing']},
+    {w:'Semana 2', t:'Plan de suministro', d:'Operaciones, compras y logística revisan si pueden cumplir esa demanda: capacidad, materia prima, proveedores y transporte.', who:['Operaciones','Compras','Logística']},
+    {w:'Semana 3', t:'Reunión previa', d:'Un equipo pequeño cruza los dos planes, los traduce a dinero con finanzas y prepara escenarios para lo que no cuadra.', who:['Coordinador S&OP','Finanzas']},
+    {w:'Semana 4', t:'Reunión ejecutiva', d:'La dirección decide qué escenario se aprueba, qué se prioriza y quién hace qué. Sale un solo plan, y el ciclo vuelve a empezar.', who:['Dirección','Todas las áreas']}
+  ];
+  const cycle = document.getElementById('cycle');
+  const nodesG = document.getElementById('cyNodes');
+  const prog = document.getElementById('cyProg');
+  const bars = document.querySelectorAll('#cyBar i');
+  const CX = 180, CY = 180, R = 130, STEP_MS = 4200;
+  const nodes = steps.map((s, i) => {
+    const a = (-90 + i * 72) * Math.PI / 180, x = CX + R * Math.cos(a), y = CY + R * Math.sin(a);
+    const g = mk('g', {class:'cy-node', tabindex:'0', role:'button', 'aria-label':'Paso ' + (i + 1) + ': ' + s.t}, nodesG);
+    if (i === 0) mk('circle', {class:'cy-pulse', cx:x, cy:y, r:22, style:'transform-origin:' + x + 'px ' + y + 'px; transform-box:view-box'}, g);
+    mk('circle', {cx:x, cy:y, r:22}, g);
+    const tx = mk('text', {x:x, y:y}, g); tx.textContent = '0' + (i + 1);
+    const out = i === 0 ? 38 : 32, lx = CX + (R + out) * Math.cos(a), ly = CY + (R + out) * Math.sin(a) + (i === 0 ? -4 : 6);
+    const cap = mk('text', {class:'cap', x:lx, y:ly}, g);
+    cap.textContent = ['Datos', 'Demanda', 'Suministro', 'Previa', 'Decisión'][i];
+    cap.style.textAnchor = Math.abs(Math.cos(a)) < 0.2 ? 'middle' : (Math.cos(a) > 0 ? 'start' : 'end');
+    return g;
+  });
+  let cyIdx = -1, cyTimer = null, cyAuto = true;
+  const setStep = (i) => {
+    cyIdx = i;
+    const pulse = nodesG.querySelector('.cy-pulse');
+    const n = nodes[i].querySelector('circle:not(.cy-pulse)');
+    pulse.setAttribute('cx', n.getAttribute('cx')); pulse.setAttribute('cy', n.getAttribute('cy'));
+    pulse.style.transformOrigin = n.getAttribute('cx') + 'px ' + n.getAttribute('cy') + 'px';
+    if (i === 0) { prog.style.transition = 'none'; prog.setAttribute('stroke-dashoffset', 100); prog.getBoundingClientRect(); prog.style.transition = ''; }
+    prog.setAttribute('stroke-dashoffset', 100 - i * 20);
+    nodes.forEach((g, k) => { g.classList.toggle('on', k === i); g.classList.toggle('done', k < i); });
+    bars.forEach((b, k) => { b.classList.remove('on'); b.classList.toggle('done', k < i); });
+    void bars[i].offsetWidth; bars[i].classList.add('on');
+    document.getElementById('cyStep').textContent = 'PASO 0' + (i + 1) + ' DE 05';
+    swapText(document.getElementById('cySwap'), () => {
+      const s = steps[i];
+      document.getElementById('cyWeek').textContent = s.w;
+      document.getElementById('cyTitle').textContent = s.t;
+      document.getElementById('cyDesc').textContent = s.d;
+      const who = document.getElementById('cyWho'); who.textContent = '';
+      s.who.forEach((w) => { const sp = document.createElement('span'); sp.textContent = w; who.appendChild(sp); });
+    });
+  };
+  const cyLoop = () => {
+    if (!cyAuto) return;
+    setStep((cyIdx + 1) % 5);
+    cyTimer = setTimeout(cyLoop, STEP_MS);
+  };
+  nodes.forEach((g, i) => {
+    const go = () => { cyAuto = false; clearTimeout(cyTimer); cycle.classList.add('paused'); cycle.classList.remove('run'); setStep(i); };
+    g.addEventListener('click', go);
+    g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+  });
+  setStep(0);
+
+  /* ===== Figura 4: demanda vs plan ===== */
+  const months = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+  const dem   = [128, 88, 138, 92, 96, 100, 142, 96, 90, 101, 116, 162];
+  const plan0 = [108,108,108,108,108,108,108,108,108,108,108,108];
+  const plan1 = [124, 90, 132, 94, 96, 100, 138, 97, 92, 100, 113, 156];
+  const notes = {0:'Clases', 2:'Promo', 6:'Bono 14', 11:'Aguinaldo'};
+  const chartEl = document.getElementById('chart');
+  const narrow = chartEl.clientWidth < 560;
+  const W = narrow ? 440 : 760, H = narrow ? 330 : 300;
+  document.getElementById('chartSvg').setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+  if (narrow) chartEl.classList.add('narrow');
+  const X0 = narrow ? 24 : 50, X1 = W - (narrow ? 24 : 50), Y0 = H - 50, Y1 = 36, VMIN = 70, VMAX = 170;
+  const xs = (i) => X0 + i * (X1 - X0) / 11;
+  const ys = (v) => Y0 - (v - VMIN) / (VMAX - VMIN) * (Y0 - Y1);
+  const grid = document.getElementById('grid');
+  [80, 100, 120, 140, 160].forEach((v) => { mk('line', {x1:X0 - 10, x2:X1 + 10, y1:ys(v), y2:ys(v)}, grid); });
+  const labels = document.getElementById('labels');
+  months.forEach((m, i) => {
+    const t = mk('text', {class:'ax', x:xs(i), y:Y0 + 32, 'text-anchor':'middle'}, labels); t.textContent = narrow ? m[0] : m;
+    if (notes[i] !== undefined) {
+      const anc = i === 0 ? 'start' : (i === 11 ? 'end' : 'middle');
+      const n = mk('text', {class:'ann', x:xs(i) + (i === 0 ? -6 : (i === 11 ? 6 : 0)), y:ys(dem[i]) - 14, 'text-anchor':anc}, labels); n.textContent = notes[i];
+    }
+  });
+  const pathOf = (arr) => arr.map((v, i) => (i ? 'L' : 'M') + xs(i).toFixed(1) + ' ' + ys(v).toFixed(1)).join(' ');
+  document.getElementById('lnDem').setAttribute('d', pathOf(dem));
+  const lnPlan = document.getElementById('lnPlan');
+  const gapG = document.getElementById('gapBars');
+  const gbars = dem.map((d, i) => mk('rect', {class:'gapbar', x:xs(i) - 9, width:18, rx:3}, gapG));
+  const dotsG = document.getElementById('dots');
+  dem.forEach((v, i) => mk('circle', {cx:xs(i), cy:ys(v), r:3.5, fill:'#FDFAF7', class:'gapbar', style:'opacity:1'}, dotsG));
+  let planNow = plan0.slice();
+  const gapVal = document.getElementById('gapVal');
+  const drawPlan = () => {
+    lnPlan.setAttribute('d', pathOf(planNow));
+    let total = 0;
+    gbars.forEach((b, i) => {
+      const d = dem[i], p = planNow[i], top = Math.min(ys(d), ys(p)), h = Math.abs(ys(d) - ys(p));
+      b.setAttribute('y', top); b.setAttribute('height', Math.max(h, 0.01));
+      b.setAttribute('fill', d > p ? '#E0642F' : '#5B7FD6');
+      total += Math.abs(d - p);
+    });
+    gapVal.textContent = fmt(total) + ' unidades';
+  };
+  drawPlan();
+  const chart = chartEl;
+  let mode = 0;
+  const setMode = (m) => {
+    if (m === mode) return;
+    mode = m;
+    const from = planNow.slice(), to = m ? plan1 : plan0;
+    tween(1200, (e) => { planNow = from.map((v, i) => v + (to[i] - v) * e); drawPlan(); });
+    chart.querySelectorAll('.seg button').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.mode === m)));
+  };
+  let chartAuto = null;
+  chart.querySelectorAll('.seg button').forEach((b) => b.addEventListener('click', () => { clearTimeout(chartAuto); setMode(+b.dataset.mode); }));
+
+  /* ===== Aparición al hacer scroll ===== */
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((en) => {
+      if (!en.isIntersecting) return;
+      const el = en.target;
+      el.classList.add('in');
+      if (el === align) playAlign();
+      if (el === balance) { setBalance(0); if (!reduce) balTimer = setTimeout(balLoop, 3800); }
+      if (el === cycle && !reduce && cyAuto) { cycle.classList.add('run'); setStep(0); cyTimer = setTimeout(cyLoop, STEP_MS); }
+      if (el === chart && !reduce) chartAuto = setTimeout(() => setMode(1), 3200);
+      el.querySelectorAll('[data-count],[data-range]').forEach(countUp);
+      io.unobserve(el);
+    });
+  }, {threshold: 0.3});
+  document.querySelectorAll('.rv, #align').forEach((el) => io.observe(el));
+  if (reduce) { cycle.classList.add('paused'); }
+}
+</script>
+
+</body>
+</html>
